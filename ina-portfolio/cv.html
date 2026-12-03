@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inashem Baru | CV</title>
+  <meta name="description" content="View or download Inashem J. Baru's latest CV.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, "Segoe UI", system-ui, sans-serif;
+      background: #071326;
+      color: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; display: grid; grid-template-rows: auto 1fr; }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px max(16px, env(safe-area-inset-left, 0px));
+      border-bottom: 1px solid #24364b;
+      background: #0d1b2e;
+    }
+    .bar p { margin: 0; font-size: .9rem; color: #a8b8d0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .actions a {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid #2785ff;
+      border-radius: 3px;
+      color: #ffffff;
+      background: #2785ff;
+      font-size: .88rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .actions a.secondary { color: #2785ff; background: transparent; }
+    main { display: grid; place-items: center; padding: 24px; }
+    .cv-card { max-width: 560px; padding: 32px; border: 1px solid #24364b; border-radius: 4px; background: #0d1b2e; text-align: center; }
+    .cv-card h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.5rem); }
+    .cv-card p { margin: 12px 0 24px; color: #a8b8d0; line-height: 1.6; }
+    .cv-card .actions { justify-content: center; }
+    @media (max-width: 520px) {
+      .bar { align-items: flex-start; flex-direction: column; }
+      iframe { min-height: calc(100vh - 100px); }
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <p>Inashem J. Baru · Curriculum Vitae</p>
+    <nav class="actions" aria-label="CV actions">
+      <a class="secondary" href="index.html">Back to portfolio</a>
+      <a href="assets/Inashem_Baru_CV_final.pdf" target="_blank" rel="noopener">Open PDF</a>
+      <a href="assets/Inashem_Baru_CV_final.pdf" download>Download CV</a>
+    </nav>
+  </header>
+  <main>
+    <section class="cv-card">
+      <h1>My latest CV</h1>
+      <p>Open the original PDF to view the complete one-page CV, or download a copy to your device.</p>
+      <nav class="actions" aria-label="CV actions">
+        <a href="assets/Inashem_Baru_CV_final.pdf" target="_blank" rel="noopener">View CV</a>
+        <a class="secondary" href="assets/Inashem_Baru_CV_final.pdf" download>Download PDF</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

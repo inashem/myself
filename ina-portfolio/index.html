@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ina Baru | Developer Portfolio</title>
+  <meta name="description" content="The portfolio of Inashem (Ina) Baru, a Computer Science student and software developer in Windhoek, Namibia.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Ina Baru home"><span class="brand-mark">IB</span><span class="brand-name">Ina Baru</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="index.html" data-page-link="home">Home</a><a href="about.html" data-page-link="about">About</a>
+      <a href="skills.html" data-page-link="skills">Skills</a><a href="projects.html" data-page-link="projects">Projects</a>
+      <a href="journey.html" data-page-link="journey">Journey</a><a href="lab.html" data-page-link="lab">Lab</a>
+      <a href="contact.html" data-page-link="contact">Contact</a>
+    </nav>
+    <div class="tools"><a class="btn btn-small" href="cv.html" target="_blank" rel="noopener">CV</a><button class="btn btn-small btn-ghost" id="themeBtn" type="button" aria-label="Toggle light or dark theme">Theme</button></div>
+  </header>
+  <main id="main">
+    <section class="hero home-hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span id="heroName">Inashem Baru</span> · Windhoek, Namibia</p>
+          <h1>Building technology.<br>Solving real problems.</h1>
+          <p class="role">Software &amp; Systems Engineering <span aria-hidden="true">|</span> ICT Systems</p>
+          <p class="lead" id="heroTagline"></p>
+          <div class="cta"><a class="btn" href="projects.html">Explore projects <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="assets/Inashem_Baru_CV_final.pdf" download>Download CV</a><a class="btn btn-ghost" href="contact.html">Contact me</a></div>
+          <a class="hero-index" href="#home-details"><span>01</span> / SCROLL TO EXPLORE ↓</a>
+        </div>
+        <div class="hero-art">
+          <figure class="portrait-3d"><img src="assets/ina-baru-portrait.png" alt="Portrait of Inashem J. Baru"></figure>
+        </div>
+      </div>
+    </section>
+    <section id="home-details" class="wrap home-details">
+      <div class="section-kicker"><span>01 — SNAPSHOT</span><span>SCROLL TO EXPLORE ↓</span></div>
+      <div id="stats" class="stats stats-row" aria-label="Quick facts"></div>
+      <div class="explore-grid">
+        <a class="explore-card" href="about.html"><span class="card-number">01</span><h2>About</h2><p>The person and purpose behind the work.</p><span class="card-arrow">↗</span></a>
+        <a class="explore-card" href="projects.html"><span class="card-number">02</span><h2>Selected work</h2><p>Software and systems made for real people.</p><span class="card-arrow">↗</span></a>
+        <a class="explore-card" href="lab.html"><span class="card-number">03</span><h2>Playground</h2><p>A terminal, a small game, and a little fun.</p><span class="card-arrow">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="foot"><div class="wrap"><span id="year"></span> Inashem J. Baru <span class="footer-note">DESIGNED & BUILT WITH INTENTION</span></div></footer>
+  <script src="js/data.js"></script><script src="js/main.js"></script><script src="js/loading-screen.js"></script><script src="js/character.js"></script><script src="js/game.js"></script>
+</body>
+</html>

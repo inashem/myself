@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab | Ina Baru</title>
+  <meta name="description" content="Explore Ina Baru's interactive portfolio terminal and Egg Catcher game.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="lab">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar"><a class="brand" href="index.html" aria-label="Ina Baru home"><span class="brand-mark">IB</span><span class="brand-name">Ina Baru</span></a><nav id="nav" aria-label="Main navigation"><a href="index.html" data-page-link="home">Home</a><a href="about.html" data-page-link="about">About</a><a href="skills.html" data-page-link="skills">Skills</a><a href="projects.html" data-page-link="projects">Projects</a><a href="journey.html" data-page-link="journey">Journey</a><a href="lab.html" data-page-link="lab">Lab</a><a href="contact.html" data-page-link="contact">Contact</a></nav><div class="tools"><a class="btn btn-small" href="cv.html" target="_blank" rel="noopener">CV</a><button class="btn btn-small btn-ghost" id="themeBtn" type="button" aria-label="Toggle light or dark theme">Theme</button></div></header>
+  <main id="main" class="page-main">
+    <section class="page-heading wrap"><p class="eyebrow">05 / INTERACTIVE PLAYGROUND</p><h1>Welcome to the <span class="gradient-text">lab.</span></h1><p class="lead">Try the command line or take a break with a tiny game.</p></section>
+    <section class="wrap lab-picker" aria-label="Choose a lab activity">
+      <button class="lab-option active" type="button" data-lab-target="terminal" aria-pressed="true"><span>01</span><strong>Portfolio terminal</strong><small>Explore commands and portfolio data</small></button>
+      <button class="lab-option" type="button" data-lab-target="play" aria-pressed="false"><span>02</span><strong>Egg Catcher</strong><small>Play a small family-business game</small></button>
+    </section>
+    <section id="terminal" class="wrap block page-block lab-panel" data-lab-panel="terminal"><h2>Portfolio terminal</h2><p class="sub">Type <code>help</code>. Use the arrow keys for history and Tab to complete.</p><div class="term" id="term"><div id="termOut" class="term-out" aria-live="polite"></div><form id="termForm" class="term-form" autocomplete="off"><label for="termIn" class="prompt">ina@windhoek:~$</label><input id="termIn" type="text" spellcheck="false" autocapitalize="off" autocomplete="off"></form></div></section>
+    <section id="play" class="wrap block lab-panel" data-lab-panel="play" hidden><h2>Egg Catcher</h2><p class="sub">A small tribute to the family egg business. Catch fresh eggs, grab golden ones for bonus points, dodge the rotten ones.</p><div class="game-wrap"><div class="game-hud"><span>Score <strong id="gScore">0</strong></span><span>Lives <strong id="gLives">3</strong></span><span>Best <strong id="gBest">0</strong></span><span>Level <strong id="gLevel">1</strong></span></div><canvas id="game" aria-label="Egg Catcher game. Move with mouse, touch or arrow keys." tabindex="0"></canvas><div class="game-actions"><button class="btn" id="gStart" type="button">Start</button><button class="btn btn-ghost" id="gPause" type="button">Pause</button></div><p class="hint">Mouse or touch: drag. Keyboard: Left and Right arrows or A and D. Space starts, P pauses.</p></div></section>
+  </main>
+  <footer class="foot"><div class="wrap"><span id="year"></span> Inashem J. Baru <span class="footer-note">DESIGNED & BUILT WITH INTENTION</span></div></footer>
+  <script src="js/data.js"></script><script src="js/main.js"></script><script src="js/loading-screen.js"></script><script src="js/character.js"></script><script src="js/game.js"></script>
+</body>
+</html>
